@@ -1,0 +1,11 @@
+@"
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3
+celerybeat-schedule
+.DS_Store
+.idea/
+.vscode/
+"@ | Set-Content .gitignore
